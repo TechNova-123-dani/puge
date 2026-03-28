@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from menvolved.org/gallery by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 17 Mar 2026 20:13:08 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <title>Gallery - Menvolved Initiative</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="MenVolved Initiative Gallery" name="keywords">
+    <meta
+        content="Explore photos and videos showcasing MenVolved Initiative's programs, community engagements, and advocacy work."
+        name="description">
+
+    <!-- Favicon -->
+    <link href="img/menvolved.jpg" rel="icon">
+
+    <!-- Google Fonts & Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Saira:wght@500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link href="../cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="../cdn.jsdelivr.net/npm/bootstrap-icons%401.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Bootstrap & Custom Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        #navbar {
+            background-color: transparent;
+            transition: background-color 0.4s ease-in-out;
+        }
+
+        #navbar.scrolled {
+            background-color: #003366;
+        }
+
+        #navbar img {
+            height: 70px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay h5 {
+            color: white;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .video-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .video-item iframe {
+            width: 100%;
+            height: 250px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar Start -->
+    <div class="container-fluid fixed-top px-0">
+        <nav class="navbar navbar-expand-lg navbar-dark py-lg-0 px-lg-5" id="navbar">
+            <a class='navbar-brand ms-4 ms-lg-0' href='index.html'>
+                <img src="img/menvolved-logo.png" alt="MenVolved Initiative Logo">
+            </a>
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse"
+                data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto p-4 p-lg-0">
+                    <a class='nav-item nav-link' href='index.html'>Home</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                        <div class="dropdown-menu m-0">
+                            <a class='dropdown-item' href='about.html'>About MenVolved</a>
+                            <a class='dropdown-item' href='vision.html'>Our Vision & Mission</a>
+                            <a class='dropdown-item' href='core-values.html'>Core Values</a>
+                            <a class='dropdown-item' href='team.html'>Our Team</a>
+                            <a class='dropdown-item' href='partners.html'>Our Partners</a>
+                            <a class='dropdown-item' href='history.html'>Our History</a>
+                        </div>
+                    </div>
+                    <a class='nav-item nav-link' href='programmes.html'>Programmes</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Menvolved
+                            Media</a>
+                        <div class="dropdown-menu m-0">
+                            <a class='dropdown-item' href='updates.html'>Updates</a>
+                            <a class='dropdown-item active' href='gallery.html'>Gallery</a>
+                            <a class='dropdown-item' href='library.html'>Library</a>
+                        </div>
+                    </div>
+                    <a class='nav-item nav-link' href='contact.html'>Contact</a>
+                </div>
+                <div class="d-none d-lg-flex ms-2">
+                    <a class='btn btn-outline-primary py-2 px-3' href='donate.html'>
+                        Donate Now
+                        <div class="d-inline-flex btn-sm-square bg-white text-primary rounded-circle ms-2">
+                            <i class="fa fa-arrow-right"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header mb-5">
+        <div class="container text-center">
+            <h1 class="display-4 text-white">Gallery</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a class='text-white' href='index.html'>Home</a></li>
+                    <li class="breadcrumb-item text-primary active" aria-current="page">Gallery</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Gallery Section Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto mb-5" style="max-width: 600px;">
+                <h2 class="display-6">Our Work in Pictures & Videos</h2>
+                <p>Explore moments from our programs, events, and community outreach initiatives.</p>
+            </div>
+
+            <!-- Image Gallery -->
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-1.jpg" alt="Sports For Change">
+                        <div class="gallery-overlay">
+                            <h5>Sports For Change</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-2.jpg" alt="Collective Action">
+                        <div class="gallery-overlay">
+                            <h5>Collective Action</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-6.jpg" alt="Gender Equality Training">
+                        <div class="gallery-overlay">
+                            <h5>Gender Equality Training</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-3.jpg" alt="Community Service">
+                        <div class="gallery-overlay">
+                            <h5>Community Service</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-4.jpg" alt="Community Service">
+                        <div class="gallery-overlay">
+                            <h5>Community Service</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-5.jpg" alt="Community Service">
+                        <div class="gallery-overlay">
+                            <h5>Community Service</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-7.jpg" alt="Community Service">
+                        <div class="gallery-overlay">
+                            <h5>International Activity</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-8.jpg" alt="Media Engagement">
+                        <div class="gallery-overlay">
+                            <h5>Media Engagement</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-9.jpg" alt="Hygiene Day">
+                        <div class="gallery-overlay">
+                            <h5>Hygiene Day 2025</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-10.jpg" alt="Day of the African Child">
+                        <div class="gallery-overlay">
+                            <h5>Day of the African Child</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-11.jpg" alt="Day of the African Child">
+                        <div class="gallery-overlay">
+                            <h5>Day of the African Child</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-12.jpg" alt="Day of the African Child">
+                        <div class="gallery-overlay">
+                            <h5>Day of the African Child</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-13.jpg" alt="Day of the African Child">
+                        <div class="gallery-overlay">
+                            <h5>Day of the African Child</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="img/programme-17.jpg" alt="Day of the African Child">
+                        <div class="gallery-overlay">
+                            <h5>Elders Signing a Declaration to End FGM and Child Marriage</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5 text-center">
+                <h2 class="display-6 mb-4">Watch Our Work In Action</h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 position-relative">
+                    <div class="video-item position-relative">
+                        <video id="promoVideo" src="img/media.mp4" class="w-100 rounded shadow"
+                            preload="metadata">
+                        </video>
+                        <button id="playButton"
+                            class="btn btn-light position-absolute top-50 start-50 translate-middle rounded-circle shadow"
+                            style="width: 60px; height: 60px;">
+                            ▶
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+        </div>
+    </div>
+    <!-- Gallery Section End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-white-50 footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h1 class="fw-bold text-primary mb-4">Men<span class="text-white">volved</span></h1>
+                    <p>Promoting gender equality, positive masculinity, and empowering children and young people for a
+                        just and inclusive society.</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-square me-2" href="https://twitter.com/involvementk" target="_blank"><i
+                                class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square me-2" href="https://www.facebook.com/share/16JgKpcEiY/"
+                            target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square me-2"
+                            href="https://www.instagram.com/menvolved?utm_source=qr&amp;igsh=ejZ5YzJmZXE3cXVu"
+                            target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-square" href="https://linkedin.com/company/menvolvedinitiative"
+                            target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-light mb-4">Contact Us</h5>
+                    <p><i class="fa fa-map-marker-alt me-3"></i>Narok Town, AFC Building</p>
+                    <p><i class="fa fa-phone-alt me-3"></i>+254 712 788 412</p>
+                    <p><i class="fa fa-envelope me-3"></i>involvementkenya@gmail.com</p>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-light mb-4">Quick Links</h5>
+                    <a class='btn btn-link' href='about.html'>About Us</a>
+                    <a class='btn btn-link' href='programmes.html'>Our Programs</a>
+                    <a class='btn btn-link' href='contact.html'>Contact Us</a>
+                    <a class='btn btn-link' href='donate.html'>Donate</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-light mb-4">Stay Updated</h5>
+                    <p>Sign up to receive updates on our programs and initiatives.</p>
+                    <div class="position-relative mx-auto" style="max-width: 400px;">
+                        <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="text"
+                            placeholder="Your email">
+                        <button type="button"
+                            class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; 2025 Menvolved Initiative. All Rights Reserved.
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        Designed by TumXpert Services
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <script>
+        window.addEventListener('scroll', function () {
+            document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+        const video = document.getElementById('promoVideo');
+        const playButton = document.getElementById('playButton');
+
+        playButton.addEventListener('click', () => {
+            if (video.paused) {
+                video.play();
+                playButton.style.display = 'none';
+            } else {
+                video.pause();
+                playButton.style.display = 'block';
+            }
+        });
+
+        video.addEventListener('click', () => {
+            if (!video.paused) {
+                video.pause();
+                playButton.style.display = 'block';
+            }
+        });
+
+        video.addEventListener('ended', () => {
+            playButton.style.display = 'block';
+        });
+    </script>
+
+    <script src="../cdn.jsdelivr.net/npm/bootstrap%405.0.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+
+<!-- Mirrored from menvolved.org/gallery by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 17 Mar 2026 20:13:15 GMT -->
+</html>

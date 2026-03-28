@@ -1,0 +1,19 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 17 Mar 2026 23:11:28 at https://menvolved.org/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://menvolved.org/ -O1 "C:\My Web Sites\https___menvolved.org_" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+23:13:48	Warning: 	file not stored in cache due to bogus state (broken size, expected 42151643 got 21803905): https://menvolved.org/img/media.mp4
+23:13:49	Warning: 	Retry after error -4 (Incorrect length (21803905 Bytes, 42151643 expected)) at link https://menvolved.org/img/media.mp4 (from https://menvolved.org/)
+23:13:49	Error: 	"Not Found" (404) at link https://menvolved.org/docs/gender-equality-report-2024.pdf (from https://menvolved.org/)
+23:13:49	Error: 	"Not Found" (404) at link https://menvolved.org/docs/positive-masculinity-toolkit.pdf (from https://menvolved.org/)
+23:13:49	Error: 	"Not Found" (404) at link https://menvolved.org/docs/annual-impact-report-2023.pdf (from https://menvolved.org/)
+23:13:49	Error: 	"Not Found" (404) at link https://menvolved.org/lib/wow/wow.min.js (from https://menvolved.org/)
+23:14:51	Warning: 	file not stored in cache due to bogus state (broken size, expected 42151643 got 41518349): https://menvolved.org/img/media.mp4
+23:14:51	Warning: 	Retry after error -4 (Incorrect length (41518349 Bytes, 42151643 expected)) at link https://menvolved.org/img/media.mp4 (from https://menvolved.org/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 27 seconds : 69 links scanned, 61 files written (62795137 bytes overall) [62123369 bytes received at 300112 bytes/sec], 2366090 bytes transferred using HTTP compression in 34 files, ratio 69%
+(4 errors, 4 warnings, 0 messages)
